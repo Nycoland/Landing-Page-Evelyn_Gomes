@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evelyn Gomes - Nutricionista</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link ref="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="preeconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    
+    <style>
+        /* Definindo a paleta de cores e fontes*/
+
+        :root {
+            --cor-primaria: #fca27e; /* cores para botões e destaques*/
+            --cor-secundaria: #8b9e66; /* cor de fundo*/
+            --cor-texto: #000000; /* cor do texto*/
+            --cor-fundo-alt: #f9f8f4;
+            --fonte-principal: 'EB Garamond', serif; 
+        }
+
+        body {
+            font-family: var(--fonte-principal);
+            background-color: var(--cor-secundaria);
+            color: var(--cor-texto);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--fonte-principal);
+            color: var(--cor-texto);
+        }
+
+        .section-padding {
+            padding: 80px 0;;
+        }
+
+        .bg-light-green {
+            background-color: var(--cor-secundaria);
+        }
+
+        .bg-alt {
+            background-color: var(--cor-fundo-alt);
+        }
+
+        .btn-primary {
+            background-color: var(--cor-primaria);
+            border-color: var(--cor-primaria);
+            padding: 12px 24px;
+            font-weight: 500;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--cor-primaria);
+            border-color: var(--cor-primaria);
+        }
+
+        .navbar-brand {
+            font-family: var(--fonte-principal);
+            font-size: 1.5rem;
+        }
+
+        .navbar-nav .nav-link {
+            color: var(--cor-texto);
+            font-weight: 500;
+            margin: 0 0.5rem;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--cor-primaria);
+        }
+
+        .navbar-logo {
+            height: 35px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Estilos para a seção Hero*/
+
+        #hero {
+            padding-top: 120px;
+            padding-bottom: 120px;
+        }
+
+        #hero .hero-img {
+            width: 500px;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        #sobre .sobre-img {
+            width: 600px;
+            height: 600px;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        /* Estilo para cards de serviço*/
+
+        .card {
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-icon i {
+            font-size: 3rem;
+            color: var(--cor-primaria);
+        }
+
+        /* Estilos para o rodapé*/
+
+        footer {
+            background-color: #2b3e23;
+            color: white;
+            padding-top: 50px;
+            padding-bottom: 30px;
+            width: 100%;
+            margin: 0;
+        }
+
+        footer a {
+            color: #e0e0e0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--cor-primaria);
+        }
+
+        footer i {
+            font-size: 1.1rem;
+            color: var(--cor-primaria);
+        }
+    </style>
+</head>
+<body>
+
+    <!--Cabeçalho -->
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/favicon.png" alt="Logo" class="navbar-logo me-3">
+                Evelyn Gomes<span style="color: var(--cor-primaria);"> Nutricionista Clínica</span></a>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre Mim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mentoria.html">Mentoria Diamante</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-primary whatsapp-btn" href="#">Agende sua consulta</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="bg-[#8b9e66]">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">Transforme sua relação com a comida e com você.</h1>
+                    <p class="lead my-4">Nutrição empática e personalidade para você alcançar seus objetivos de saúde com equilíbrio e sem restrições desnecessárias.</p>
+                    <a class="btn btn-primary btn-lg whatsapp-btn">Quero começar minha jornada</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="assets/foto-home.jpg" alt="Evelyn Gomes" class="img-fluid rounded hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Mim -->
+    <section id="sobre" class="bg-alt section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="assets/foto-sobre.jpg" alt="Evelyn Gomes" class="img-fluid rounded sobre-img">
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 ps-lg-5">
+                    <h2 class="mb-3">Prazer, sou Evelyn Gomes</h2>
+                    <p>Com mais de 3 anos de experiência, minha missão é ajudar você a redescobrir o prazer de comer bem. Acredito em uma nutrição baseada em ciência, mas aplicada com empatia e respeito à sua individualidade.</p>
+                    <p>Minha abordagem é focada em reeducação alimentar e na construção de hábitos sustentáveis para a vida toda.</p>
+                    <a href="#servicos" class="btn btn-primary">Conheça meus serviços</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="bg-light-green section-padding">
+        <div class="container text-center">
+            <h2 class="mb-5">Como posso te ajudar:</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-4">
+                    <div class="card p-4 h-100">
+                        <div class="card-icon mb-3"><i class="bi bi-person-check"></i></div>
+                        <h4 class="card-title">Acompanhamento de 60 dias</h4>
+                        <p class="card-text">Uma avaliação completa para entendermos seus objetivos e criarmos um plano alimentar 100% personalizado para você.</p>
+                    </div>
+                </div>
+                <div class="co-lg-4 col-md-4">
+                    <div class="card p-4 h-100">
+                        <div class="card-icon mb-3"><i class="bi bi-clipboard2-pulse"></i></div>
+                        <h4 class="card-title">Acompanhamento de 90 dias</h4>
+                        <p class="card-text"> Três avaliações completas para acompanharmos seus progressos e planos alimentares</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="card p-4 h-100">
+                        <div class="card-icon mb-3"><i class="bi bi-clipboard2-pulse"></i></div>
+                        <h4 class="card-title">Desafio Reset</h4>
+                        <p class="card-text">O reset alimentar é uma abordagem intensiva para redefinir hábitos e promover mudanças significativas na sua saúde.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="bg-alt section-padding">
+        <div class="container">
+            <h2 class="text-center mb-5">O que meus pacientes dizem:</h2>
+
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    
+                    <div class="carousel-item active">
+                        <div class="d-flex justify-content-center">
+                            <img src="assets/feedback1.PNG" 
+                                 class="d-block rounded shadow-lg" 
+                                 style="max-height: 300px; max-width: 100%; object-fit: contain;" 
+                                 alt="Depoimento de paciente 1">
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center">
+                            <img src="assets/feedback2.PNG" 
+                                 class="d-block rounded shadow-lg" 
+                                 style="max-height: 300px; max-width: 100%; object-fit: contain;" 
+                                 alt="Depoimento de paciente 2">
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center">
+                            <img src="assets/feedback3.PNG" 
+                                 class="d-block rounded shadow-lg" 
+                                 style="max-height: 300px; max-width: 100%; object-fit: contain;" 
+                                 alt="Depoimento de paciente 3">
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center">
+                            <img src="assets/feedback4.PNG" 
+                                 class="d-block rounded shadow-lg" 
+                                 style="max-height: 300px; max-width: 100%; object-fit: contain;" 
+                                 alt="Depoimento de paciente 4">
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true" style="background-size: 50%;"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true" style="background-size: 50%;"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </div>
+    </section>
+            
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container text-center text-md-start">
+            <div class="row">
+
+                <div class="col-md-5 col-lg-5 mx-auto mb-4">
+                    <h4 class="text-uppercase mb-4 fw-bold" style="color: var(--cor-primaria);">Evelyn Gomes</h4>
+                    <p class="fs-5 mb-1">Nutricionista Clínica | CRN: 16805</p>
+                    <p class="small" style="color: #ccc;">Transformando vidas através da alimentação equilibrada e consciente.</p>
+                </div>
+
+                <div class="col-md-3 col-lg-3 mx-auto mb-4">
+                    <h4 class="text-uppercase mb-4 fw-bold" style="color: var(--cor-primaria);">Links</h4>
+                    <ul class="list-unstyled fs-6">
+                        <li><a href="#hero" class="d-block mb-2">Início</a></li>
+                        <li><a href="#sobre" class="d-block mb-2">Sobre Mim</a></li>
+                        <li><a href="#servicos" class="d-block mb-2">Serviços</a></li>
+                        <li><a href="#depoimentos" class="d-block mb-2">Depoimentos</a></li>
+                        <li><a href="mentoria.html" class="d-block mb-2">Mentoria Diamante</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 col-lg-4 mx-auto mb-4">
+                    <h4 class="text-uppercase mb-4 fw-bold" style="color: var(--cor-primaria);">Contato</h4>
+                    <p class="mb-2"><i class="bi bi-envelope-fill me-2"></i><a href="mailto:evelyngomesnutri2706@gmail.com">Email: evelyngomesnutri2706@gmail.com</a></p>
+                </div>
+            </div>
+
+            <hr class="mb-4 border-secundary">
+
+            <div class="row align-items-center">
+                <div class="col-md-12 text-center">
+                    <p class="mb-0 small">
+                        &copy; 2025 Evelyn Gomes. Todos os direitos reservados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
