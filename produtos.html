@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+
+    <style>
+        :root {
+            --cor-primaria: #fca27e; 
+            --cor-secundaria: #8b9e66; 
+            --cor-texto: #000000; 
+            --cor-fundo-alt: #f9f8f4;
+            --fonte-principal: 'EB Garamond', serif; 
+        }
+
+        body {
+            font-family: var(--fonte-principal);
+            background-color: var(--cor-fundo-alt); /* Usando o fundo claro para dar destaque às capas */
+            color: var(--cor-texto);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--fonte-principal);
+            color: var(--cor-texto);
+        }
+
+        .section-padding { padding: 80px 0; }
+        .bg-light-green { background-color: var(--cor-secundaria); }
+
+        .btn-primary {
+            background-color: var(--cor-primaria);
+            border-color: var(--cor-primaria);
+            padding: 12px 24px;
+            font-weight: 500;
+            color: #fff;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #e58d69;
+            border-color: #e58d69;
+            transform: translateY(-2px);
+            color: #fff;
+        }
+
+        .navbar-brand { font-family: var(--fonte-principal); font-size: 1.5rem; }
+        .navbar-nav .nav-link { color: var(--cor-texto); font-weight: 500; margin: 0 0.5rem; transition: 0.3s; }
+        .navbar-nav .nav-link:hover { color: var(--cor-primaria); }
+        .navbar-logo { height: 35px; width: auto; object-fit: contain; }
+
+        /* Estilo da Página de Produtos */
+        .hero-produtos {
+            padding: 150px 0 80px 0;
+            background-color: var(--cor-secundaria);
+            color: #fff;
+            text-align: center;
+        }
+        
+        .hero-produtos h1 { color: #fff; }
+
+        /* Grid e Cards de E-books */
+        .ebook-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .ebook-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(139, 158, 102, 0.2);
+            border-color: var(--cor-secundaria);
+        }
+
+        /* Padronização das Capas (3:4 Ratio para livros) */
+        .ebook-cover {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            border-bottom: 3px solid var(--cor-primaria);
+        }
+
+        .ebook-content {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .ebook-price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--cor-secundaria);
+            margin: 15px 0;
+        }
+
+        /* Rodapé */
+        footer { background-color: #2b3e23; color: white; padding: 50px 0 30px 0; }
+        footer a { color: #e0e0e0; text-decoration: none; transition: 0.3s; }
+        footer a:hover { color: var(--cor-primaria); }
+        footer i { color: var(--cor-primaria); }
+        
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero-produtos { padding: 120px 0 60px 0; }
+        }
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="assets/favicon.png" alt="Logo" class="navbar-logo me-3">
+                Evelyn Gomes<span class="d-none d-md-inline ms-1" style="color: var(--cor-primaria);"> Nutricionista Clínica</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html#hero">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#sobre">Sobre Mim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#depoimentos">Depoimentos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mentoria.html">Mentoria Diamante</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary whatsapp-btn" href="#">Agende sua consulta</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-produtos">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-3">Biblioteca da Nutri</h1>
+            <p class="lead mb-0" style="color: rgba(255,255,255,0.9);">
+                Conhecimento prático e acessível para transformar sua rotina alimentar em casa.
+            </p>
+        </div>
+    </section>
+
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-5 justify-content-center">
+                
+                <!-- Produto 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="ebook-card">
+                        <!-- Crie uma imagem de capa 600x800px para colocar aqui -->
+                        <img src="assets/capa-ebook.jpeg" alt="E-book Protocolo Desinflame" class="ebook-cover" onerror="this.src='https://placehold.co/600x800/8b9e66/FFF?text=Capa+E-book+1'">
+                        
+                        <div class="ebook-content">
+                            <h4 class="fw-bold mb-2">Protocolo Desinflame</h4>
+                            <p class="small text-muted mb-0">O protocolo de 15 dias para reduzir inchaço, recuperar a leveza e destravar seu emagrecimento sem dietas extremas.</p>
+                            
+                            <div class="mt-auto"> <!-- mt-auto empurra o preço e botão pro final do card -->
+                                <div class="ebook-price">R$ 97,00</div>
+                                <!-- Substitua o href pelo link de checkout da Hotmart/Kiwify -->
+                                <a href="https://pay.kiwify.com.br/JO9Tkts" class="btn btn-primary w-100" target="_blank"><i class="bi bi-cart3 me-2"></i>Comprar Agora</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <!-- <div class="col-lg-4 col-md-6">
+                    <div class="ebook-card">
+                        <img src="assets/capa-ebook-2.jpg" alt="E-book Emagrecimento" class="ebook-cover" onerror="this.src='https://placehold.co/600x800/8b9e66/FFF?text=Capa+E-book+2'">
+                        
+                        <div class="ebook-content">
+                            <span class="badge bg-danger mb-2 align-self-start">Mais Vendido</span>
+                            <h4 class="fw-bold mb-2">Manual do Emagrecimento</h4>
+                            <p class="small text-muted mb-0">Entenda a ciência por trás da perda de peso e aprenda a montar seu próprio prato de forma estratégica.</p>
+                            
+                            <div class="mt-auto">
+                                <div class="ebook-price">R$ 67,90</div>
+                                <a href="#" class="btn btn-primary w-100" target="_blank"><i class="bi bi-cart3 me-2"></i>Comprar Agora</a>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Produto 3 -->
+                <!-- <div class="col-lg-4 col-md-6">
+                    <div class="ebook-card">
+                        <img src="assets/capa-ebook-3.jpg" alt="E-book Lanches" class="ebook-cover" onerror="this.src='https://placehold.co/600x800/8b9e66/FFF?text=Capa+E-book+3'">
+                        
+                        <div class="ebook-content">
+                            <h4 class="fw-bold mb-2">Lanches Intermediários</h4>
+                            <p class="small text-muted mb-0">Opções nutritivas para matar aquela fome da tarde no trabalho, incluindo lista de compras no mercado.</p>
+                            
+                            <div class="mt-auto">
+                                <div class="ebook-price">R$ 27,90</div>
+                                <a href="#" class="btn btn-primary w-100" target="_blank"><i class="bi bi-cart3 me-2"></i>Comprar Agora</a>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-5 col-lg-5 mx-auto mb-4">
+                    <h4 class="text-uppercase mb-4 fw-bold" style="color: var(--cor-primaria);">Evelyn Gomes</h4>
+                    <p class="fs-5 mb-1">Nutricionista Clínica | CRN: 16805</p>
+                    <p class="small" style="color: #ccc;">Transformando vidas através da alimentação equilibrada.</p>
+                </div>
+
+                <div class="col-md-3 col-lg-3 mx-auto mb-4">
+                    <h4 class="text-uppercase mb-4 fw-bold" style="color: var(--cor-primaria);">Links</h4>
+                    <ul class="list-unstyled fs-6">
+                        <li><a href="index.html#hero" class="d-block mb-2">Início</a></li>
+                        <li><a href="index.html#sobre" class="d-block mb-2">Sobre Mim</a></li>
+                        <li><a href="index.html#servicos" class="d-block mb-2">Serviços</a></li>
+                        <li><a href="index.html#depoimentos" class="d-block mb-2">Depoimentos</a></li>
+                        <li><a href="produtos.html" class="d-block mb-2">Produtos</a></li>
+                        <li><a href="mentoria.html" class="d-block mb-2">Mentoria Diamante</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 col-lg-4 mx-auto mb-4">
+                    <h4 class="text-uppercase mb-4 fw-bold" style="color: var(--cor-primaria);">Contato</h4>
+                    <p class="mb-2"><i class="bi bi-envelope-fill me-2"></i> evelyngomesnutri2706@gmail.com</p>
+                </div>
+            </div>
+            <hr class="mb-4 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-12 text-center">
+                    <p class="mb-0 small">&copy; 2026 Evelyn Gomes. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</body>
+</html>
